@@ -1,0 +1,4 @@
+messages:
+  first-join: "&7Welcome &c%player% &7to the server!"
+  join-message: "&a+ &7%player% "
+  quit-message: "&c- &7%player%"
